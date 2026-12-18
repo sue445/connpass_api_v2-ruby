@@ -6,7 +6,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: ast
@@ -14,11 +14,11 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: bigdecimal
-  version: 4.1.3
+  version: 4.1.4
   source:
     type: rubygems
 - name: binding_of_caller
@@ -26,7 +26,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: crack
@@ -34,7 +34,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: date
@@ -46,7 +46,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: dotenv
@@ -54,7 +54,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: faraday
@@ -62,7 +62,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: faraday-net_http
@@ -70,7 +70,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: fileutils
@@ -86,27 +86,31 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: hashie
-  version: '5.0'
+  version: '6.0'
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: json
-  version: '0'
+  version: '3.0'
   source:
-    type: stdlib
+    type: git
+    name: ruby/gem_rbs_collection
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
+    remote: https://github.com/ruby/gem_rbs_collection.git
+    repo_dir: gems
 - name: logger
   version: '1.7'
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: monitor
@@ -114,7 +118,7 @@ gems:
   source:
     type: stdlib
 - name: net-http
-  version: 0.11.0
+  version: 0.11.1
   source:
     type: rubygems
 - name: net-protocol
@@ -126,7 +130,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: pathname
@@ -142,7 +146,7 @@ gems:
   source:
     type: stdlib
 - name: prism
-  version: 2.2.0
+  version: 2.3.0
   source:
     type: rubygems
 - name: public_suffix
@@ -150,7 +154,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: racc
@@ -158,7 +162,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rake
@@ -166,7 +170,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rdoc
@@ -178,7 +182,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rouge
@@ -186,7 +190,7 @@ gems:
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 - name: rspec-parameterized-core
@@ -218,11 +222,11 @@ gems:
   source:
     type: stdlib
 - name: webmock
-  version: '4.0'
+  version: '5.1'
   source:
     type: git
     name: ruby/gem_rbs_collection
-    revision: c3aafe082bc1bd7891297a20029d6db4db6b182f
+    revision: 6d806dd26c8b3cbd468e1578bf71c49a3eca678f
     remote: https://github.com/ruby/gem_rbs_collection.git
     repo_dir: gems
 gemfile_lock_path: Gemfile.lock
